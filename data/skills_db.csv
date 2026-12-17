@@ -1,0 +1,114 @@
+skill,category,aliases
+python,Programming,
+java,Programming,
+javascript,Programming,js
+typescript,Programming,
+c++,Programming,cpp
+c#,Programming,csharp
+c programming,Programming,
+golang,Programming,
+sql,Programming,
+r programming,Programming,rstudio|ggplot2
+matlab,Programming,
+kotlin,Programming,
+swift,Programming,
+php,Programming,
+ruby,Programming,
+scala,Programming,
+bash,Programming,shell scripting
+html,Web Development,html5
+css,Web Development,css3
+react,Web Development,reactjs|react.js
+angular,Web Development,angularjs
+vue,Web Development,vue.js|vuejs
+node.js,Web Development,nodejs
+express.js,Web Development,expressjs
+django,Web Development,
+flask,Web Development,
+fastapi,Web Development,
+spring boot,Web Development,springboot
+streamlit,Web Development,
+rest api,Web Development,restful|rest apis|restful api
+graphql,Web Development,
+bootstrap,Web Development,
+tailwind css,Web Development,tailwind
+.net,Web Development,dotnet
+machine learning,Data Science & ML,ml
+deep learning,Data Science & ML,neural networks
+natural language processing,Data Science & ML,nlp
+computer vision,Data Science & ML,
+scikit-learn,Data Science & ML,sklearn|scikit learn
+tensorflow,Data Science & ML,
+pytorch,Data Science & ML,
+keras,Data Science & ML,
+pandas,Data Science & ML,
+numpy,Data Science & ML,
+matplotlib,Data Science & ML,
+seaborn,Data Science & ML,
+plotly,Data Science & ML,
+opencv,Data Science & ML,
+xgboost,Data Science & ML,
+hugging face,Data Science & ML,huggingface|transformers
+large language models,Data Science & ML,llm|llms
+generative ai,Data Science & ML,genai
+data analysis,Data Science & ML,data analytics
+data visualization,Data Science & ML,
+statistics,Data Science & ML,statistical analysis
+feature engineering,Data Science & ML,
+mlops,Data Science & ML,model deployment
+spacy,Data Science & ML,
+nltk,Data Science & ML,
+tf-idf,Data Science & ML,tfidf
+data cleaning,Data Science & ML,data preprocessing
+mysql,Databases,
+postgresql,Databases,postgres
+sqlite,Databases,
+mongodb,Databases,
+redis,Databases,
+oracle,Databases,
+nosql,Databases,
+firebase,Databases,
+sql server,Databases,mssql
+power bi,Data Engineering & BI,powerbi
+tableau,Data Engineering & BI,
+microsoft excel,Data Engineering & BI,ms excel|advanced excel
+apache spark,Data Engineering & BI,pyspark|spark
+hadoop,Data Engineering & BI,
+kafka,Data Engineering & BI,
+airflow,Data Engineering & BI,
+etl,Data Engineering & BI,
+data warehousing,Data Engineering & BI,
+big data,Data Engineering & BI,
+aws,Cloud & DevOps,amazon web services
+azure,Cloud & DevOps,
+gcp,Cloud & DevOps,google cloud
+docker,Cloud & DevOps,
+kubernetes,Cloud & DevOps,k8s
+git,Cloud & DevOps,
+github,Cloud & DevOps,
+gitlab,Cloud & DevOps,
+ci/cd,Cloud & DevOps,cicd|continuous integration
+jenkins,Cloud & DevOps,
+linux,Cloud & DevOps,
+terraform,Cloud & DevOps,
+github actions,Cloud & DevOps,
+data structures,CS Fundamentals,
+algorithms,CS Fundamentals,
+object-oriented programming,CS Fundamentals,oop|object oriented programming
+operating systems,CS Fundamentals,
+computer networks,CS Fundamentals,networking
+dbms,CS Fundamentals,database management
+system design,CS Fundamentals,
+design patterns,CS Fundamentals,
+multithreading,CS Fundamentals,
+agile,Practices,
+scrum,Practices,
+jira,Practices,
+unit testing,Practices,pytest|unittest
+test driven development,Practices,tdd
+problem solving,Soft Skills,
+communication,Soft Skills,
+teamwork,Soft Skills,collaboration
+leadership,Soft Skills,
+critical thinking,Soft Skills,
+time management,Soft Skills,

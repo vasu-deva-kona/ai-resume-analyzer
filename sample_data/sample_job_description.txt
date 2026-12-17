@@ -1,0 +1,6 @@
+Data Analyst Intern
+
+We are looking for a Data Analyst Intern with strong Python and SQL skills.
+You will clean data, build dashboards in Power BI or Tableau, and apply machine learning
+techniques using pandas, numpy and scikit-learn. Knowledge of statistics, data visualization,
+Git and Docker is a plus. Good communication and problem solving skills are required.
